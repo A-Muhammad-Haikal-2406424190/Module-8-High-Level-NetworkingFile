@@ -1,6 +1,5 @@
 # Reflection
 
-Berikut refleksi singkat berdasarkan implementasi gRPC pada tutorial.
 
 1. **What are the key differences between unary ,server streaming, and bi-directional streaming
 RPC (Remote Procedure Call) methods, and in what scenarios would each be most suitable?**  
